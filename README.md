@@ -10,7 +10,7 @@ entrega, cupons, parcerias e sorteios — tudo por painéis e botões.
 Como funciona, planos, FAQ, novidades e a lista completa dos 27 comandos
 com busca.
 
-## 💬 Novidades
+## 💬 Novidades.
 
 As novidades do bot são anunciadas **somente no chat oficial** do Discord:
 
